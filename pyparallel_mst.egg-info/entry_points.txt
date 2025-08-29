@@ -1,0 +1,2 @@
+[console_scripts]
+pyparallel-mst = pyparallel_mst.cli:main

@@ -1,0 +1,17 @@
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyparallel_mst"
+version = "0.1.0"
+description = "Minimum Spanning Tree algorithms (Kruskal, Prim, Boruvka) in pure Python with CLI"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name="Your Name"}]
+dependencies = ["numpy>=1.20"]
+
+[project.scripts]
+pyparallel-mst = "pyparallel_mst.cli:main"
